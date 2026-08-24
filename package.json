@@ -1,0 +1,12 @@
+{
+  "name": "edupi-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "seed": "npm --prefix backend run seed",
+    "test:backend": "npm --prefix backend run test",
+    "build": "npm --prefix frontend run build"
+  }
+}
